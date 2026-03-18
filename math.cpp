@@ -10,7 +10,7 @@ int main() {
     double firstval = number + errorval;
     double secondval = number + pos_errorval;
     cout << "Minimum value: " << firstval << endl;
-    cout << "Maximum value: " << pos_errorval << endl;
+    cout << "Maximum value: " << secondval << endl;
 
     // A square park has an area of 225 square feet. If the owner wants to put fencing around the perimeter of the park, how many feet of fencing are needed?
     double value = 225;
