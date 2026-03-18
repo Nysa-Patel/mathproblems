@@ -1,3 +1,10 @@
+/**
+* Name: Nysa Patel
+* Program Name: Math Problems
+* Date: 03/16/26
+* Extra: None 
+*/
+
 #include <iostream>
 #include <cmath>
 using namespace std;
